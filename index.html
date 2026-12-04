@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<div class="relative min-h-screen w-full overflow-hidden bg-slate-50 flex flex-col">
+    <!-- Ambient Mesh Gradient Layer -->
+    <div
+        class="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_45%,rgba(59,130,246,0.65)_0%,transparent_65%),radial-gradient(circle_at_25%_90%,rgba(244,63,94,0.85)_0%,transparent_60%),radial-gradient(circle_at_80%_90%,rgba(236,72,153,0.85)_0%,transparent_60%)]">
+    </div>
+
+    <!-- Navbar -->
+    <header class="relative z-10 flex items-center justify-between px-8 py-5">
+        <div class="flex items-center gap-2 font-bold text-xl text-slate-900">
+            <span class="text-rose-500">♥️</span> Lovable
+        </div>
+        <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-700">
+            <a href="#" class="hover:text-slate-950">Solutions</a>
+            <a href="#" class="hover:text-slate-950">Resources</a>
+            <a href="#" class="hover:text-slate-950">Community</a>
+            <a href="#" class="hover:text-slate-950">Enterprise</a>
+            <a href="#" class="hover:text-slate-950">Pricing</a>
+        </nav>
+        <div class="flex items-center gap-3">
+            <button
+                class="rounded-lg bg-white/80 px-4 py-2 text-sm font-medium text-slate-800 shadow-sm backdrop-blur-sm hover:bg-white">
+                Log in
+            </button>
+            <button
+                class="rounded-lg bg-slate-900 px-4 py-2 text-sm font-medium text-white shadow-sm hover:bg-slate-800">
+                Get started
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="relative z-10 flex flex-1 flex-col items-center justify-center px-4 text-center -mt-12">
+        <h1 class="text-4xl md:text-5xl font-bold tracking-tight text-slate-900">
+            Build something Lovable
+        </h1>
+        <p class="mt-3 text-base md:text-lg text-slate-700">
+            Create apps and websites by chatting with AI
+        </p>
+
+        <!-- Prompt Input Box -->
+        <div class="mt-8 w-full max-w-2xl rounded-2xl bg-white/95 p-4 shadow-xl ring-1 ring-black/5 backdrop-blur-md">
+            <textarea rows="3" placeholder="Ask Lovable to create a web app that..."
+                class="w-full resize-none border-0 bg-transparent text-slate-800 placeholder-slate-400 focus:outline-none text-base"></textarea>
+            <div class="mt-2 flex items-center justify-between pt-2">
+                <div class="flex items-center gap-2 text-slate-500">
+                    <button class="rounded-lg p-1.5 hover:bg-slate-100 text-xs font-medium">+ Attach</button>
+                </div>
+                <button class="rounded-full bg-slate-900 p-2 text-white hover:bg-slate-800 transition">
+                    ↑
+                </button>
+            </div>
+        </div>
+    </main>
+</div>
+
+</html>
